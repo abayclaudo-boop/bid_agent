@@ -1,38 +1,15 @@
-2026-12-01 14:43:38 | INFO    | ===== Bid News Agent starting =====
-2026-12-01 14:43:38 | INFO    | Mode: single
-2026-12-01 14:43:38 | INFO    | Dry-run: False
-2026-12-01 14:43:39 | INFO    | LLM backend: Groq (model=llama-3.3-70b-versatile, fallbacks=10) — free tier, 1000 req/day
-2026-12-01 14:43:39 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-01 14:43:39 | INFO    | Login step 1 OK — CSRF token: Wz8VjqNoHhFT…
-2026-12-01 14:43:39 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-01 14:43:40 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-01 14:43:40 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-01 14:43:40 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-01 14:43:40 | WARNING | Site returned 15 items (cap=10) — processing first 10 only.
-2026-12-01 14:43:41 | INFO    | Groq model 'llama-3.3-70b-versatile' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama-3.1-70b-versatile' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama-3.1-8b-instant' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama3-70b-8192' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama3-8b-8192' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'gemma2-9b-it' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'mixtral-8x7b-32768' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama-3.2-1b-preview' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama-3.2-3b-preview' not available — trying next fallback
-2026-12-01 14:43:41 | INFO    | Groq model 'llama3-groq-70b-8192-tool-use-preview' not available — trying next fallback
-2026-12-01 14:43:42 | INFO    | Groq: fetched 11 live models from /v1/models endpoint
-2026-12-01 14:43:42 | INFO    | Groq live model 'openai/gpt-oss-safeguard-20b' failed (non-model error) — trying next: Groq HTTP 413: {"error":{"message":"Request too large for model `openai/gpt-oss-safeguard-20b` in organization `org_01m5
-2026-12-01 14:43:42 | INFO    | Groq live model 'meta-llama/llama-prompt-guard-2-22m' failed (non-model error) — trying next: Groq HTTP 400: {"error":{"message":"`max_tokens` must be less than or equal to `512`, the maximum value for `max_tokens`
-2026-12-01 14:43:42 | INFO    | Groq live model 'canopylabs/orpheus-arabic-saudi' failed (non-model error) — trying next: Groq HTTP 400: {"error":{"message":"The model `canopylabs/orpheus-arabic-saudi` requires terms acceptance. Please have t
-2026-12-01 14:43:44 | INFO    | Groq: using model 'openai/gpt-oss-120b' (live-list fallback #3)
-2026-12-01 14:43:45 | INFO    | Skip (not relevant, score=0): የአዲስ አበባ ቄራዎች ድርጅት በጨረታ ቁጥር 6/2019 ያወጣቸውን የተለያዩ እቃዎች ግዥ በተመለከተ ከተራ ቁጥር 11 እስከ 13
-2026-12-01 14:43:48 | INFO    | Skip (not relevant, score=0): በአማራ ብሔራዊ ክልላዊ መንግሥት የሰሜን ሸዋ ዞን ገንዘብ መምሪያ የተለያዩ የዕቃና አገልግሎት ግዥዎችን በብሔራዊ ግልፅ ጨረታ 
-2026-12-01 14:43:51 | INFO    | Dashboard: appended tender 8abb9f000001
-2026-12-01 14:43:51 | INFO    | Sent: UNICEF Ethiopia invites eligible local authorized dealers to bid for the supply  (Vehicle Purchase, score=95)
-2026-12-01 14:43:56 | INFO    | Skip (not relevant, score=0): በአራዳ ክ/ከተማ የወረዳ 2 ፋይናስ ፅ/ቤት የተለያዩ እቃዎችን በጨረታ አወዳድሮ መግዛት ይፈልጋል
-2026-12-01 14:43:57 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b0d87610a538a28fb000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-01 14:44:30 | INFO    | Skip (not relevant, score=0): በአቃቂ ቃሊቲ ክ/ከተማ ሳሪስ ጤና ጣቢያ የተለያዩ ዕቃዎችን በግልጽ ጨረታ አወዳድሮ ለመግዛት ይፈልጋል
-2026-12-01 14:44:33 | INFO    | Skip (not relevant, score=0): የአራዳ ክፍለ ከተማ ፐብሊክ ሰርቪስና የሰው ሀብት ልማት ጽ/ቤት የተለያዩ ዕቃዎችን በግልፅ ጨረታ አወዳድሮ መግዛት ይፈልጋል
-2026-12-01 14:44:33 | INFO    | Dashboard: regenerated HTML with 73 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-01 14:44:33 | INFO    | Dashboard: wrote JSON array with 73 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-01 14:44:33 | INFO    | Cycle complete: {'scraped': 15, 'new': 6, 'sent': 1, 'skipped': 9, 'errors': 0}
-2026-12-01 14:44:33 | INFO    | ===== Bid News Agent finished =====
+2026-12-01 19:23:20 | INFO    | ===== Bid News Agent starting =====
+2026-12-01 19:23:20 | INFO    | Mode: single
+2026-12-01 19:23:20 | INFO    | Dry-run: False
+2026-12-01 19:23:20 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-01 19:23:20 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-01 19:23:20 | INFO    | Login step 1 OK — CSRF token: 9EfmnXbzisFu…
+2026-12-01 19:23:20 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-01 19:23:21 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-01 19:23:21 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-01 19:23:21 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-01 19:23:21 | WARNING | Site returned 15 items (cap=10) — processing first 10 only.
+2026-12-01 19:23:21 | INFO    | Dashboard: regenerated HTML with 73 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-01 19:23:21 | INFO    | Dashboard: wrote JSON array with 73 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-01 19:23:21 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 10, 'errors': 0}
+2026-12-01 19:23:21 | INFO    | ===== Bid News Agent finished =====
