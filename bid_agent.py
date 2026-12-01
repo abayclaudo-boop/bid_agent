@@ -51,46 +51,58 @@ ENV_PATH = os.path.join(SCRIPT_DIR, ".env")
 
 
 # ---------------------------------------------------------------------------
-# Inertia page helpers
-# ---------------------------------------------------------------------------
-# Tolerant finder for the Inertia page data: any attribute order, single or double quotes, extra attributes.
-_INERTIA_RE = re.compile(
-    r"<div\b[^>]*?\bdata-page\s*=\s*(?:\"([^\"]*)\"|'([^']*)')[^>]*>",
-    re.DOTALL | re.IGNORECASE,
-)
-
-
-class _InertiaMatch:
-    def __init__(self, raw):
-        self._raw = raw
-
-    def group(self, i=0):
-        return self._raw
-
-
-def _inertia_match(html_src):
-    """Return an object whose .group(1) is the raw data-page text, or None when the page has none."""
-    m = _INERTIA_RE.search(html_src or "")
-    if not m:
-        return None
-    return _InertiaMatch(m.group(1) if m.group(1) is not None else m.group(2))
-
-
-def _describe_page(resp_or_text, status=None):
-    """One safe line about what the site really returned (no secrets), for the log when parsing fails."""
-    text = getattr(resp_or_text, "text", resp_or_text) or ""
-    status = getattr(resp_or_text, "status_code", status)
-    t = re.search(r"<title[^>]*>(.*?)</title>", text, re.DOTALL | re.IGNORECASE)
-    title = re.sub(r"\s+", " ", t.group(1)).strip()[:120] if t else "(no title)"
-    low = text.lower()
-    hints = [w for w in ("cloudflare", "just a moment", "captcha", "access denied", "blocked", "enable javascript") if w in low]
-    return "status=%s, %d bytes, title=%r, hints=%s" % (status, len(text), title, hints or "none")
-
-
-# ---------------------------------------------------------------------------
 # Data models
 # ---------------------------------------------------------------------------
 @dataclass
+
+def _find_data_page(html_src: str) -> str | None:
+    """Return the raw (still HTML-escaped) data-page attribute value of the
+    Inertia root element, tolerating any attribute order, single or double
+    quotes, extra attributes, and a different element id."""
+    for tag in re.finditer(r"<div\b[^>]*>", html_src or "", re.IGNORECASE):
+        t = tag.group(0)
+        m = re.search(r"""\bdata-page\s*=\s*(?:"([^"]*)"|'([^']*)')""", t, re.DOTALL)
+        if m:
+            return m.group(1) if m.group(1) is not None else m.group(2)
+    return None
+
+
+def _snippets(text: str) -> str:
+    """Safe extra context: captcha vendor mentions, script hosts, visible text."""
+    try:
+        low = text.lower()
+        ctx = []
+        for kw in ("captcha", "turnstile", "challenge", "cf-"):
+            i = low.find(kw)
+            if i >= 0:
+                ctx.append("%s@%d: %r" % (kw, i, re.sub(r"\s+", " ", text[max(0, i-80):i+120])))
+        srcs = re.findall(r"<script[^>]+src=[\"']([^\"']+)", text, re.I)[:8]
+        vis = re.sub(r"<(script|style)\b.*?</\1>", " ", text, flags=re.S | re.I)
+        vis = re.sub(r"<[^>]+>", " ", vis)
+        vis = re.sub(r"\s+", " ", html.unescape(vis)).strip()[:300]
+        return "ctx=%s scripts=%s visible_text=%r | " % (ctx[:2], srcs, vis)
+    except Exception:
+        return ""
+
+
+def _describe_response(resp) -> str:
+    """One safe line describing what a site returned (no cookies/body dump)."""
+    try:
+        text = resp.text or ""
+        title = re.search(r"<title[^>]*>(.*?)</title>", text, re.I | re.S)
+        title = html.unescape(title.group(1).strip())[:80] if title else "-"
+        low = text.lower()
+        hints = [h for h in ("just a moment", "cloudflare", "cf-chl", "captcha",
+                             "access denied", "attention required", "enable javascript",
+                             "bot", "forbidden") if h in low]
+        return _snippets(text) + ("status=%s size=%d title=%r server=%s final_url=%s hints=%s has_data_page=%s"
+                % (resp.status_code, len(text), title,
+                   resp.headers.get("server", "-"), resp.url, hints or "none",
+                   _find_data_page(text) is not None))
+    except Exception as exc:  # never let diagnostics break the run
+        return "could not describe response: %s" % exc
+
+
 class BidItem:
     """A single candidate item pulled from the listing page."""
     site_name: str
@@ -232,9 +244,9 @@ class LoginAuthenticator:
         csrf_token = self._extract_csrf(resp.text)
         if not csrf_token:
             self.logger.error(
-                "Could not extract CSRF token from login page. Aborting login. Page: %s",
-                _describe_page(resp),
+                "Could not extract CSRF token from login page. Aborting login."
             )
+            self.logger.error("Login page diagnostics: %s", _describe_response(resp))
             return None
         self.logger.info("Login step 1 OK — CSRF token: %s…", csrf_token[:12])
 
@@ -285,10 +297,10 @@ class LoginAuthenticator:
     def _extract_csrf(self, html_src: str) -> str | None:
         """Pull the CSRF token out of a Laravel/Inertia page."""
         # Inertia.js: token is in the `data-page` JSON on <div id="app">
-        m = _inertia_match(html_src)
+        m = _find_data_page(html_src)
         if m:
             try:
-                page_data = json.loads(html.unescape(m.group(1)))
+                page_data = json.loads(html.unescape(m))
                 token = (page_data.get("props") or {}).get("csrf_token")
                 if token:
                     return token
@@ -313,11 +325,11 @@ class LoginAuthenticator:
     @staticmethod
     def _looks_authenticated(html_src: str) -> bool:
         """Heuristic: an Inertia.js page that reports `auth.user` populated."""
-        m = _inertia_match(html_src)
+        m = _find_data_page(html_src)
         if not m:
             return False
         try:
-            page_data = json.loads(html.unescape(m.group(1)))
+            page_data = json.loads(html.unescape(m))
         except json.JSONDecodeError:
             return False
         auth = (page_data.get("props") or {}).get("auth") or {}
@@ -709,7 +721,7 @@ class SiteScraper:
     def _parse_inertia_json(self, html_src: str) -> list[BidItem]:
         """Parse a Laravel/Inertia SPA page that embeds tender data
         as JSON inside `<div id="app" data-page="...">`."""
-        m = _inertia_match(html_src)
+        m = _find_data_page(html_src)
         if not m:
             self.logger.error(
                 "[%s] inertia_json parser: no <div id='app' data-page='...'> "
@@ -717,7 +729,7 @@ class SiteScraper:
             )
             return []
         try:
-            page_data = json.loads(html.unescape(m.group(1)))
+            page_data = json.loads(html.unescape(m))
         except json.JSONDecodeError as exc:
             self.logger.error(
                 "[%s] inertia_json parser: failed to decode data-page JSON: %s",
