@@ -51,6 +51,43 @@ ENV_PATH = os.path.join(SCRIPT_DIR, ".env")
 
 
 # ---------------------------------------------------------------------------
+# Inertia page helpers
+# ---------------------------------------------------------------------------
+# Tolerant finder for the Inertia page data: any attribute order, single or double quotes, extra attributes.
+_INERTIA_RE = re.compile(
+    r"<div\b[^>]*?\bdata-page\s*=\s*(?:\"([^\"]*)\"|'([^']*)')[^>]*>",
+    re.DOTALL | re.IGNORECASE,
+)
+
+
+class _InertiaMatch:
+    def __init__(self, raw):
+        self._raw = raw
+
+    def group(self, i=0):
+        return self._raw
+
+
+def _inertia_match(html_src):
+    """Return an object whose .group(1) is the raw data-page text, or None when the page has none."""
+    m = _INERTIA_RE.search(html_src or "")
+    if not m:
+        return None
+    return _InertiaMatch(m.group(1) if m.group(1) is not None else m.group(2))
+
+
+def _describe_page(resp_or_text, status=None):
+    """One safe line about what the site really returned (no secrets), for the log when parsing fails."""
+    text = getattr(resp_or_text, "text", resp_or_text) or ""
+    status = getattr(resp_or_text, "status_code", status)
+    t = re.search(r"<title[^>]*>(.*?)</title>", text, re.DOTALL | re.IGNORECASE)
+    title = re.sub(r"\s+", " ", t.group(1)).strip()[:120] if t else "(no title)"
+    low = text.lower()
+    hints = [w for w in ("cloudflare", "just a moment", "captcha", "access denied", "blocked", "enable javascript") if w in low]
+    return "status=%s, %d bytes, title=%r, hints=%s" % (status, len(text), title, hints or "none")
+
+
+# ---------------------------------------------------------------------------
 # Data models
 # ---------------------------------------------------------------------------
 @dataclass
@@ -195,7 +232,8 @@ class LoginAuthenticator:
         csrf_token = self._extract_csrf(resp.text)
         if not csrf_token:
             self.logger.error(
-                "Could not extract CSRF token from login page. Aborting login."
+                "Could not extract CSRF token from login page. Aborting login. Page: %s",
+                _describe_page(resp),
             )
             return None
         self.logger.info("Login step 1 OK — CSRF token: %s…", csrf_token[:12])
@@ -247,10 +285,7 @@ class LoginAuthenticator:
     def _extract_csrf(self, html_src: str) -> str | None:
         """Pull the CSRF token out of a Laravel/Inertia page."""
         # Inertia.js: token is in the `data-page` JSON on <div id="app">
-        m = re.search(
-            r'<div id="app" data-page="([^"]+)"',
-            html_src, re.DOTALL,
-        )
+        m = _inertia_match(html_src)
         if m:
             try:
                 page_data = json.loads(html.unescape(m.group(1)))
@@ -278,10 +313,7 @@ class LoginAuthenticator:
     @staticmethod
     def _looks_authenticated(html_src: str) -> bool:
         """Heuristic: an Inertia.js page that reports `auth.user` populated."""
-        m = re.search(
-            r'<div id="app" data-page="([^"]+)"',
-            html_src, re.DOTALL,
-        )
+        m = _inertia_match(html_src)
         if not m:
             return False
         try:
@@ -677,10 +709,7 @@ class SiteScraper:
     def _parse_inertia_json(self, html_src: str) -> list[BidItem]:
         """Parse a Laravel/Inertia SPA page that embeds tender data
         as JSON inside `<div id="app" data-page="...">`."""
-        m = re.search(
-            r'<div id="app" data-page="([^"]+)"',
-            html_src, re.DOTALL,
-        )
+        m = _inertia_match(html_src)
         if not m:
             self.logger.error(
                 "[%s] inertia_json parser: no <div id='app' data-page='...'> "
