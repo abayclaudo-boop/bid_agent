@@ -1,25 +1,14 @@
-2026-12-02 06:58:58 | INFO    | ===== Bid News Agent starting =====
-2026-12-02 06:58:58 | INFO    | Mode: single
-2026-12-02 06:58:58 | INFO    | Dry-run: False
-2026-12-02 06:58:58 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-02 06:58:58 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-02 06:58:58 | INFO    | Login step 1 OK — CSRF token: opLVl2Xnq20x…
-2026-12-02 06:58:58 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-02 06:58:59 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-02 06:59:00 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-02 06:59:00 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-02 06:59:02 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-02 06:59:03 | INFO    | Dashboard: appended tender 8a18ff000001
-2026-12-02 06:59:03 | INFO    | Sent: የአሚባራ ወረዳ ፋይናንስ ኢኮኖሚ ልማት ጽ/ቤት ለ2019 ዓ.ም በጀት አመት በካፒታል እና በመደበኛ በጀት ለሚያከናውናቸው ሥራዎ (Supplies & Equipment, score=80)
-2026-12-02 06:59:06 | INFO    | Skip (not relevant, score=0): International Rescue Committee (IRC) would like to notify bid extension.
-2026-12-02 06:59:09 | INFO    | Dashboard: appended tender 8a5a07000001
-2026-12-02 06:59:09 | INFO    | Sent: የኢትዮጵያ የእንስሳት ሐኪሞች ማኅበር (Ethiopian Veterinary Association-EVA) ሙሉ በሙሉ በኤሌክትሪክ ኃይ (Vehicle Purchase, score=90)
-2026-12-02 06:59:13 | INFO    | Dashboard: appended tender 8a7132000001
-2026-12-02 06:59:13 | INFO    | Sent: The UNHCR Representation Office in Ethiopia invites bids for two distinct projec (Vehicle Purchase, score=80)
-2026-12-02 06:59:14 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b0a9eeb0a538a3718000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-02 06:59:47 | INFO    | Dashboard: appended tender 8a3718000001
-2026-12-02 06:59:47 | INFO    | Sent: Hope Enterprise University College (HEUC) invites qualified insurance companies  (Vehicle Purchase, score=85)
-2026-12-02 06:59:48 | INFO    | Dashboard: regenerated HTML with 77 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-02 06:59:48 | INFO    | Dashboard: wrote JSON array with 77 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-02 06:59:48 | INFO    | Cycle complete: {'scraped': 15, 'new': 5, 'sent': 4, 'skipped': 11, 'errors': 0}
-2026-12-02 06:59:48 | INFO    | ===== Bid News Agent finished =====
+2026-12-03 06:20:08 | INFO    | ===== Bid News Agent starting =====
+2026-12-03 06:20:08 | INFO    | Mode: single
+2026-12-03 06:20:08 | INFO    | Dry-run: False
+2026-12-03 06:20:08 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-03 06:20:08 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-03 06:20:09 | INFO    | Login step 1 OK — CSRF token: aYjXDE7obWcg…
+2026-12-03 06:20:09 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-03 06:20:09 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-03 06:20:10 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-03 06:20:10 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-03 06:20:10 | INFO    | Dashboard: regenerated HTML with 77 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-03 06:20:10 | INFO    | Dashboard: wrote JSON array with 77 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-03 06:20:10 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
+2026-12-03 06:20:10 | INFO    | ===== Bid News Agent finished =====
