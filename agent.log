@@ -1,23 +1,21 @@
-2026-12-04 07:32:58 | INFO    | ===== Bid News Agent starting =====
-2026-12-04 07:32:58 | INFO    | Mode: single
-2026-12-04 07:32:58 | INFO    | Dry-run: False
-2026-12-04 07:32:58 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-04 07:32:58 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-04 07:32:58 | INFO    | Login step 1 OK — CSRF token: lFqFvVWiNHzM…
-2026-12-04 07:32:58 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-04 07:32:59 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-04 07:33:00 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-04 07:33:00 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-04 07:33:01 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-04 07:33:03 | INFO    | Dashboard: appended tender 8a8d6f000001
-2026-12-04 07:33:03 | INFO    | Sent: Ethiopian Agricultural Transformation Institute: Procurement of Vehicle (Vehicle Purchase, score=90)
-2026-12-04 07:33:06 | INFO    | Dashboard: appended tender 8abf73000001
-2026-12-04 07:33:06 | INFO    | Sent: Ethiopian Agricultural Transformation Institute: Procurement of Vehicle (Vehicle Purchase, score=90)
-2026-12-04 07:33:11 | INFO    | Dashboard: appended tender 8a214f000001
-2026-12-04 07:33:11 | INFO    | Sent: በደቡብ ኢት/ያ ክልል የወላይታ ሶዶ ከተማ አስተዳደር ፋይናንስና ፕላን ልማት መምሪያ ለ2019 በጀት ዓመት የተለያዩ እቃዎችንና (Vehicle Purchase, score=80)
-2026-12-04 07:33:15 | INFO    | Dashboard: appended tender 8a1b9e000001
-2026-12-04 07:33:15 | INFO    | Sent: St. Paul's Hospital Millennium Medical College: Procurement of Maintenance and R (Vehicle Maintenance, score=80)
-2026-12-04 07:33:16 | INFO    | Dashboard: regenerated HTML with 81 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-04 07:33:16 | INFO    | Dashboard: wrote JSON array with 81 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-04 07:33:16 | INFO    | Cycle complete: {'scraped': 15, 'new': 4, 'sent': 4, 'skipped': 11, 'errors': 0}
-2026-12-04 07:33:16 | INFO    | ===== Bid News Agent finished =====
+2026-12-04 20:21:29 | INFO    | ===== Bid News Agent starting =====
+2026-12-04 20:21:29 | INFO    | Mode: single
+2026-12-04 20:21:29 | INFO    | Dry-run: False
+2026-12-04 20:21:29 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-04 20:21:29 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-04 20:21:29 | INFO    | Login step 1 OK — CSRF token: ppNGLLWUNF1u…
+2026-12-04 20:21:29 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-04 20:21:30 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-04 20:21:31 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-04 20:21:31 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-04 20:21:32 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-04 20:21:34 | INFO    | Dashboard: appended tender 8aa130000001
+2026-12-04 20:21:34 | INFO    | Sent: The Korea International Cooperation Agency (KOICA) Ethiopia Office invites seale (Vehicle Purchase, score=90)
+2026-12-04 20:21:37 | INFO    | Dashboard: appended tender 8a4563000001
+2026-12-04 20:21:37 | INFO    | Sent: የደቡብ ኢትዮጵያ ክልል መንግስት ንግድና ኢንዲስትሪ ልማት ቢሮ ከክልሉ መንግስት ለ2019 በተፈቀደለት በጀት ዓመት ዓመታዊ የመ (Vehicle Maintenance, score=90)
+2026-12-04 20:21:41 | INFO    | Dashboard: appended tender 8a48e5000001
+2026-12-04 20:21:41 | INFO    | Sent: Ethio telecom invites all interested and eligible bidders by this National Compe (Vehicle Purchase, score=90)
+2026-12-04 20:21:42 | INFO    | Dashboard: regenerated HTML with 84 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-04 20:21:42 | INFO    | Dashboard: wrote JSON array with 84 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-04 20:21:42 | INFO    | Cycle complete: {'scraped': 15, 'new': 3, 'sent': 3, 'skipped': 12, 'errors': 0}
+2026-12-04 20:21:42 | INFO    | ===== Bid News Agent finished =====
