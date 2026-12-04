@@ -1,14 +1,23 @@
-2026-12-03 06:20:08 | INFO    | ===== Bid News Agent starting =====
-2026-12-03 06:20:08 | INFO    | Mode: single
-2026-12-03 06:20:08 | INFO    | Dry-run: False
-2026-12-03 06:20:08 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-03 06:20:08 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-03 06:20:09 | INFO    | Login step 1 OK — CSRF token: aYjXDE7obWcg…
-2026-12-03 06:20:09 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-03 06:20:09 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-03 06:20:10 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-03 06:20:10 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-03 06:20:10 | INFO    | Dashboard: regenerated HTML with 77 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-03 06:20:10 | INFO    | Dashboard: wrote JSON array with 77 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-03 06:20:10 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-03 06:20:10 | INFO    | ===== Bid News Agent finished =====
+2026-12-04 07:32:58 | INFO    | ===== Bid News Agent starting =====
+2026-12-04 07:32:58 | INFO    | Mode: single
+2026-12-04 07:32:58 | INFO    | Dry-run: False
+2026-12-04 07:32:58 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-04 07:32:58 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-04 07:32:58 | INFO    | Login step 1 OK — CSRF token: lFqFvVWiNHzM…
+2026-12-04 07:32:58 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-04 07:32:59 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-04 07:33:00 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-04 07:33:00 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-04 07:33:01 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-04 07:33:03 | INFO    | Dashboard: appended tender 8a8d6f000001
+2026-12-04 07:33:03 | INFO    | Sent: Ethiopian Agricultural Transformation Institute: Procurement of Vehicle (Vehicle Purchase, score=90)
+2026-12-04 07:33:06 | INFO    | Dashboard: appended tender 8abf73000001
+2026-12-04 07:33:06 | INFO    | Sent: Ethiopian Agricultural Transformation Institute: Procurement of Vehicle (Vehicle Purchase, score=90)
+2026-12-04 07:33:11 | INFO    | Dashboard: appended tender 8a214f000001
+2026-12-04 07:33:11 | INFO    | Sent: በደቡብ ኢት/ያ ክልል የወላይታ ሶዶ ከተማ አስተዳደር ፋይናንስና ፕላን ልማት መምሪያ ለ2019 በጀት ዓመት የተለያዩ እቃዎችንና (Vehicle Purchase, score=80)
+2026-12-04 07:33:15 | INFO    | Dashboard: appended tender 8a1b9e000001
+2026-12-04 07:33:15 | INFO    | Sent: St. Paul's Hospital Millennium Medical College: Procurement of Maintenance and R (Vehicle Maintenance, score=80)
+2026-12-04 07:33:16 | INFO    | Dashboard: regenerated HTML with 81 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-04 07:33:16 | INFO    | Dashboard: wrote JSON array with 81 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-04 07:33:16 | INFO    | Cycle complete: {'scraped': 15, 'new': 4, 'sent': 4, 'skipped': 11, 'errors': 0}
+2026-12-04 07:33:16 | INFO    | ===== Bid News Agent finished =====
