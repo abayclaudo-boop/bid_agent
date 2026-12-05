@@ -1,28 +1,14 @@
-2026-12-05 15:14:47 | INFO    | ===== Bid News Agent starting =====
-2026-12-05 15:14:47 | INFO    | Mode: single
-2026-12-05 15:14:47 | INFO    | Dry-run: False
-2026-12-05 15:14:47 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-05 15:14:47 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-05 15:14:47 | INFO    | Login step 1 OK — CSRF token: UCvI9ZyFM6VW…
-2026-12-05 15:14:47 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-05 15:14:48 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-05 15:14:48 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-05 15:14:48 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-05 15:14:49 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-05 15:14:51 | INFO    | Dashboard: appended tender 8a1b56000001
-2026-12-05 15:14:51 | INFO    | Sent: ፊንጫኣ ስኳር ፋብርካ የተለያዩ ተሽከርካሪ መኪናዎች እና ሞተር ሳይክሎችን በግልጽ ጨረታ አወዳድሮ ለመግዛት ይፈልጋል (Vehicle Purchase, score=85)
-2026-12-05 15:14:54 | INFO    | Dashboard: appended tender 8ae760000001
-2026-12-05 15:14:54 | INFO    | Sent: Chain of Love for Human and Environmental Development (COLHED) invites eligible  (Vehicle Purchase, score=90)
-2026-12-05 15:14:59 | INFO    | Dashboard: appended tender 8add56000001
-2026-12-05 15:14:59 | INFO    | Sent: የሀዋሳ ከተማ አስ/ፋ/ኢ/ል/መምሪያ ንብረቶችን ባሉበት ሁኔታ መሸጥ፤ ሌሎች አገልግሎቶችና ዕቃዎችን መግዛት ይፈልጋል (Vehicle Purchase, score=80)
-2026-12-05 15:15:00 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b13bb6d0a538a3768000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-05 15:15:32 | INFO    | Dashboard: appended tender 8a3768000001
-2026-12-05 15:15:32 | INFO    | Sent: The National Bank of Ethiopia invites interested and eligible bidders for the su (Vehicle Purchase, score=90)
-2026-12-05 15:15:35 | INFO    | Dashboard: appended tender 8a91ac000001
-2026-12-05 15:15:35 | INFO    | Sent: UNICEF Ethiopia invites eligible local authorized dealers to bid for the supply  (Vehicle Purchase, score=90)
-2026-12-05 15:15:39 | INFO    | Dashboard: appended tender 8a29b0000001
-2026-12-05 15:15:39 | INFO    | Sent: Ethiopian Customs Commission: በጉምሩክ/ኮሚሽን/ሀዋሳ ቅ/ጽ/ቤት በሀዋሳ ከተማ የተሸከርካሪ ጥጋና ጋራጅ (የከ (Vehicle Maintenance, score=90)
-2026-12-05 15:15:40 | INFO    | Dashboard: regenerated HTML with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-05 15:15:40 | INFO    | Dashboard: wrote JSON array with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-05 15:15:40 | INFO    | Cycle complete: {'scraped': 15, 'new': 6, 'sent': 6, 'skipped': 9, 'errors': 0}
-2026-12-05 15:15:40 | INFO    | ===== Bid News Agent finished =====
+2026-12-05 23:51:11 | INFO    | ===== Bid News Agent starting =====
+2026-12-05 23:51:11 | INFO    | Mode: single
+2026-12-05 23:51:11 | INFO    | Dry-run: False
+2026-12-05 23:51:11 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-05 23:51:11 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-05 23:51:12 | INFO    | Login step 1 OK — CSRF token: 2nNDaXcoyqnQ…
+2026-12-05 23:51:12 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-05 23:51:13 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-05 23:51:13 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-05 23:51:13 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-05 23:51:13 | INFO    | Dashboard: regenerated HTML with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-05 23:51:13 | INFO    | Dashboard: wrote JSON array with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-05 23:51:13 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
+2026-12-05 23:51:13 | INFO    | ===== Bid News Agent finished =====
