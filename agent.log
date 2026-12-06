@@ -1,14 +1,14 @@
-2026-12-05 23:51:11 | INFO    | ===== Bid News Agent starting =====
-2026-12-05 23:51:11 | INFO    | Mode: single
-2026-12-05 23:51:11 | INFO    | Dry-run: False
-2026-12-05 23:51:11 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-05 23:51:11 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-05 23:51:12 | INFO    | Login step 1 OK — CSRF token: 2nNDaXcoyqnQ…
-2026-12-05 23:51:12 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-05 23:51:13 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-05 23:51:13 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-05 23:51:13 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-05 23:51:13 | INFO    | Dashboard: regenerated HTML with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-05 23:51:13 | INFO    | Dashboard: wrote JSON array with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-05 23:51:13 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-05 23:51:13 | INFO    | ===== Bid News Agent finished =====
+2026-12-06 15:17:44 | INFO    | ===== Bid News Agent starting =====
+2026-12-06 15:17:44 | INFO    | Mode: single
+2026-12-06 15:17:44 | INFO    | Dry-run: False
+2026-12-06 15:17:44 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-06 15:17:44 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-06 15:17:44 | INFO    | Login step 1 OK — CSRF token: jo4a3yK8qvUU…
+2026-12-06 15:17:44 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-06 15:17:45 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-06 15:17:45 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-06 15:17:45 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-06 15:17:45 | INFO    | Dashboard: regenerated HTML with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-06 15:17:45 | INFO    | Dashboard: wrote JSON array with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-06 15:17:45 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
+2026-12-06 15:17:45 | INFO    | ===== Bid News Agent finished =====
