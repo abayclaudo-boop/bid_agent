@@ -1,14 +1,40 @@
-2026-12-06 23:56:59 | INFO    | ===== Bid News Agent starting =====
-2026-12-06 23:56:59 | INFO    | Mode: single
-2026-12-06 23:56:59 | INFO    | Dry-run: False
-2026-12-06 23:56:59 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-06 23:56:59 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-06 23:56:59 | INFO    | Login step 1 OK — CSRF token: c96q6h9MRtPf…
-2026-12-06 23:56:59 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-06 23:57:00 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-06 23:57:00 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-06 23:57:00 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-06 23:57:00 | INFO    | Dashboard: regenerated HTML with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-06 23:57:00 | INFO    | Dashboard: wrote JSON array with 90 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-06 23:57:00 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-06 23:57:00 | INFO    | ===== Bid News Agent finished =====
+2026-12-07 18:33:14 | INFO    | ===== Bid News Agent starting =====
+2026-12-07 18:33:14 | INFO    | Mode: single
+2026-12-07 18:33:14 | INFO    | Dry-run: False
+2026-12-07 18:33:14 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-07 18:33:14 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-07 18:33:14 | INFO    | Login step 1 OK — CSRF token: JeNotAupZl7a…
+2026-12-07 18:33:14 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-07 18:33:15 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-07 18:33:16 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-07 18:33:16 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-07 18:33:17 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-07 18:33:19 | INFO    | Dashboard: appended tender 8ab909000001
+2026-12-07 18:33:19 | INFO    | Sent: Global Bank Ethiopia S.C. invites eligible and qualified suppliers for the suppl (Vehicle Maintenance, score=90)
+2026-12-07 18:33:24 | INFO    | Dashboard: appended tender 8ab8b9000001
+2026-12-07 18:33:24 | INFO    | Sent: Sidama Bank invites all interested and eligible bidders by National Competitive  (Vehicle Purchase, score=90)
+2026-12-07 18:33:28 | INFO    | Dashboard: appended tender 8aab16000001
+2026-12-07 18:33:28 | INFO    | Sent: Elshaddai Child Development Organization (ECDO) invites eligible vehicle supplie (Vehicle Purchase, score=95)
+2026-12-07 18:33:33 | INFO    | Dashboard: appended tender 8a1655000001
+2026-12-07 18:33:33 | INFO    | Sent: በደ/ም/ኢ/ሕ/ክ/መ/ትም/ቢሮ ቦንጋ የትምህርት ኮሌጅ በ2019 የበጀት ዓመት የኮሌጁን ተልዕኮ ለማስፈጸም የሚውሉ ዕቃዎችን በግ (Vehicle Purchase, score=80)
+2026-12-07 18:33:37 | INFO    | Dashboard: appended tender 8a5730000001
+2026-12-07 18:33:37 | INFO    | Sent: The National Bank of Ethiopia invites interested and eligible bidders for the su (Vehicle Purchase, score=90)
+2026-12-07 18:33:38 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b16957e0a538a1ded000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-07 18:34:10 | INFO    | Dashboard: appended tender 8a1ded000001
+2026-12-07 18:34:10 | INFO    | Sent: Development Expertise Center (DEC) invites sealed bids from eligible and qualifi (Vehicle Purchase, score=90)
+2026-12-07 18:34:15 | INFO    | Dashboard: appended tender 8a1fdf000001
+2026-12-07 18:34:15 | INFO    | Sent: The Network of Ethiopian Women's Associations (NEWA) invites eligible and qualif (Vehicle Purchase, score=90)
+2026-12-07 18:34:16 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b168e380a538a3424000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-07 18:34:49 | INFO    | Dashboard: appended tender 8a3424000001
+2026-12-07 18:34:49 | INFO    | Sent: The Korea International Cooperation Agency (KOICA) Ethiopia Office invites seale (Vehicle Purchase, score=85)
+2026-12-07 18:34:52 | INFO    | Dashboard: appended tender 8a8b1f000001
+2026-12-07 18:34:52 | INFO    | Sent: UNICEF Ethiopia invites eligible local authorized dealers to bid for the supply  (Vehicle Purchase, score=90)
+2026-12-07 18:34:56 | INFO    | Dashboard: appended tender 8a4d13000001
+2026-12-07 18:34:56 | INFO    | Sent: የአዲስ አበባ ከተማ አስተዳደደር የኮንስትራክሽን ዲዛይን፣ ግንባታና ማማከር ድርጅት ከባድ መኪኖች በጨረታ አወዳድሮ ግዥ መፈፀም (Vehicle Purchase, score=95)
+2026-12-07 18:34:58 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b164f5a0a538a4d4a000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-07 18:35:30 | INFO    | Dashboard: appended tender 8a4d4a000001
+2026-12-07 18:35:30 | INFO    | Sent: የገቢዎች ሚኒስቴር: ኮምቦልቻ ቅርንጫፍ ጽ/ቤት: የተሽከርካሪዎች እና ሞተር ሳይክሎች ጥገና እና ሰርቪስ አገልግሎት ግዥ መፈፀም (Vehicle Maintenance, score=90)
+2026-12-07 18:35:31 | INFO    | Dashboard: regenerated HTML with 101 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-07 18:35:31 | INFO    | Dashboard: wrote JSON array with 101 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-07 18:35:31 | INFO    | Cycle complete: {'scraped': 15, 'new': 11, 'sent': 11, 'skipped': 4, 'errors': 0}
+2026-12-07 18:35:31 | INFO    | ===== Bid News Agent finished =====
