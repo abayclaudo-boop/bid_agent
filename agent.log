@@ -1,26 +1,14 @@
-2026-12-08 17:42:35 | INFO    | ===== Bid News Agent starting =====
-2026-12-08 17:42:35 | INFO    | Mode: single
-2026-12-08 17:42:35 | INFO    | Dry-run: False
-2026-12-08 17:42:35 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-08 17:42:35 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-08 17:42:35 | INFO    | Login step 1 OK — CSRF token: 9Xg8F00Ho6fo…
-2026-12-08 17:42:35 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-08 17:42:36 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-08 17:42:37 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-08 17:42:37 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-08 17:42:38 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-08 17:42:40 | INFO    | Dashboard: appended tender 8adda0000001
-2026-12-08 17:42:40 | INFO    | Sent: The GIZ Country Office invites eligible local companies to participate in the Ca (Vehicle Maintenance, score=95)
-2026-12-08 17:42:44 | INFO    | Dashboard: appended tender 8a49dd000001
-2026-12-08 17:42:44 | INFO    | Sent: የኮምቦልቻ ማረሚያ ቤት መምሪያ በ2019 በጀት ዓመት የተለያዩ እቃዎች በግልጽ ጨረታ አወዳድሮ ለመግዛት ይፈልጋል (Vehicle Purchase, score=80)
-2026-12-08 17:42:48 | INFO    | Dashboard: appended tender 8a4e4d000001
-2026-12-08 17:42:48 | INFO    | Sent: የኦሮሚያ መሬት ቢሮ የመስሪያ ቤቱ ተሽከርካሪዎችን ህጋዊ ጋራዥ አወዳድሮ ማስጠገን ይፈልጋል (Vehicle Purchase, score=90)
-2026-12-08 17:42:49 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b17baa90a538aa2ed000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-08 17:43:25 | INFO    | Dashboard: appended tender 8aa2ed000001
-2026-12-08 17:43:25 | INFO    | Sent: በአማራ ብሔራዊ ክልላዊ መንግስት በሰሜን ሸዋ ዞን የአንጎለላና ጠራ ወረዳ ፍርድ ቤት ለ2019 በጀት ዓመት አገልግሎት የሚውል  (Vehicle Maintenance, score=80)
-2026-12-08 17:43:30 | INFO    | Dashboard: appended tender 8a0f4c000001
-2026-12-08 17:43:30 | INFO    | Sent: በሲዳማ ብ/ክ/መ/እንስሳት ሀብት ልማት ቢሮ የሀዋሳ ዳልጋ ከብት አባለዘር ማምረቻ፣ ማቀነባበሪያና ማሰራጫ ማዕከል በ2019 በጀ (Vehicle Purchase, score=80)
-2026-12-08 17:43:31 | INFO    | Dashboard: regenerated HTML with 106 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-08 17:43:31 | INFO    | Dashboard: wrote JSON array with 106 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-08 17:43:31 | INFO    | Cycle complete: {'scraped': 15, 'new': 5, 'sent': 5, 'skipped': 10, 'errors': 0}
-2026-12-08 17:43:31 | INFO    | ===== Bid News Agent finished =====
+2026-12-09 03:16:35 | INFO    | ===== Bid News Agent starting =====
+2026-12-09 03:16:35 | INFO    | Mode: single
+2026-12-09 03:16:35 | INFO    | Dry-run: False
+2026-12-09 03:16:35 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-09 03:16:35 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-09 03:16:36 | INFO    | Login step 1 OK — CSRF token: ItTGOmkEW09I…
+2026-12-09 03:16:36 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-09 03:16:36 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-09 03:16:37 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-09 03:16:37 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-09 03:16:37 | INFO    | Dashboard: regenerated HTML with 106 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-09 03:16:37 | INFO    | Dashboard: wrote JSON array with 106 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-09 03:16:37 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
+2026-12-09 03:16:37 | INFO    | ===== Bid News Agent finished =====
