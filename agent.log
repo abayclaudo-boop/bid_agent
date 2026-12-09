@@ -1,14 +1,31 @@
-2026-12-09 03:16:35 | INFO    | ===== Bid News Agent starting =====
-2026-12-09 03:16:35 | INFO    | Mode: single
-2026-12-09 03:16:35 | INFO    | Dry-run: False
-2026-12-09 03:16:35 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-09 03:16:35 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-09 03:16:36 | INFO    | Login step 1 OK — CSRF token: ItTGOmkEW09I…
-2026-12-09 03:16:36 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-09 03:16:36 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-09 03:16:37 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-09 03:16:37 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-09 03:16:37 | INFO    | Dashboard: regenerated HTML with 106 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-09 03:16:37 | INFO    | Dashboard: wrote JSON array with 106 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-09 03:16:37 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-09 03:16:37 | INFO    | ===== Bid News Agent finished =====
+2026-12-09 20:00:13 | INFO    | ===== Bid News Agent starting =====
+2026-12-09 20:00:13 | INFO    | Mode: single
+2026-12-09 20:00:13 | INFO    | Dry-run: False
+2026-12-09 20:00:13 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-09 20:00:13 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-09 20:00:14 | INFO    | Login step 1 OK — CSRF token: JRVTxNTnSWhq…
+2026-12-09 20:00:14 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-09 20:00:14 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-09 20:00:15 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-09 20:00:15 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-09 20:00:16 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-09 20:00:17 | INFO    | Dashboard: appended tender 8a7bb2000001
+2026-12-09 20:00:17 | INFO    | Sent: The Hunger Project – Ethiopia (THP-E) invites qualified vendors to submit sealed (Vehicle Purchase, score=90)
+2026-12-09 20:00:21 | INFO    | Dashboard: appended tender 8a38ae000001
+2026-12-09 20:00:21 | INFO    | Sent: The Hunger Project Ethiopia (THP-E) invites qualified vendors to supply a brand  (Vehicle Purchase, score=95)
+2026-12-09 20:00:25 | INFO    | Dashboard: appended tender 8a38ae000001
+2026-12-09 20:00:25 | INFO    | Sent: The GIZ Country Office invites eligible local companies to participate in the Ca (Vehicle Maintenance, score=90)
+2026-12-09 20:00:28 | INFO    | Dashboard: appended tender 8a8ee3000001
+2026-12-09 20:00:28 | INFO    | Sent: Ethio telecom invites all interested and eligible bidders by this National Compe (Vehicle Purchase, score=90)
+2026-12-09 20:00:29 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b1941f10a538ab436000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-09 20:01:02 | INFO    | Dashboard: appended tender 8ab436000001
+2026-12-09 20:01:02 | INFO    | Sent: ኢንሪች አግሮ ኢንዱስትሪ ኃ/የተ/የግ/ማህበር በሸገር ከተማ ለገጣፎ ለሚገኘው ዋናው መ/ቤት ለበር ለበር ሽያጭ አገልግሎት የሚው (Vehicle Purchase, score=90)
+2026-12-09 20:01:06 | INFO    | Dashboard: appended tender 8acf4e000001
+2026-12-09 20:01:06 | INFO    | Sent: በደቡብ ኢትዮጵያ ክልል የወላይታ ሶዶ ከተማ አስተዳደር ፋይናንስና ፕላን ልማት መምሪያ ለ2019 በጀት ዓመት የተለያዩ የተሽከር (Vehicle Maintenance, score=85)
+2026-12-09 20:01:07 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b1911e80a538acef0000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-09 20:01:40 | INFO    | Dashboard: appended tender 8acef0000001
+2026-12-09 20:01:40 | INFO    | Sent: የደቡብ ምዕራብ ኢትዮጵያ ሕዝቦች ክልል መንግሥት ፋይናንስ ቢሮ የቤትና የመስክ ተሽከርካሪዎች፣ አምቡላንስ፣ የተለያዩ ማሽነሪ ተ (Vehicle Purchase, score=90)
+2026-12-09 20:01:41 | INFO    | Dashboard: regenerated HTML with 113 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-09 20:01:41 | INFO    | Dashboard: wrote JSON array with 113 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-09 20:01:41 | INFO    | Cycle complete: {'scraped': 15, 'new': 7, 'sent': 7, 'skipped': 8, 'errors': 0}
+2026-12-09 20:01:41 | INFO    | ===== Bid News Agent finished =====
