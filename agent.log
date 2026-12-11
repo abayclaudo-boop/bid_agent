@@ -1,29 +1,21 @@
-2026-12-10 21:59:26 | INFO    | ===== Bid News Agent starting =====
-2026-12-10 21:59:26 | INFO    | Mode: single
-2026-12-10 21:59:26 | INFO    | Dry-run: False
-2026-12-10 21:59:26 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-10 21:59:26 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-10 21:59:27 | INFO    | Login step 1 OK — CSRF token: dSR4lrESq71t…
-2026-12-10 21:59:27 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-10 21:59:27 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-10 21:59:28 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-10 21:59:28 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-10 21:59:30 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-10 21:59:31 | INFO    | Dashboard: appended tender 8aa30e000001
-2026-12-10 21:59:31 | INFO    | Sent: የምስራቅ ጐጃም ዞን ፖሊስ መምሪያ የጽፈህት መሳሪያዎች፣ ህትመት፣ የተሽከርካሪ ዘይትና ቅባት፣ የጽዳት እቃ፣ ኤሌክትሪክ እቃዎች (Vehicle Maintenance, score=90)
-2026-12-10 21:59:35 | INFO    | Dashboard: appended tender 8a8ae4000001
-2026-12-10 21:59:35 | INFO    | Sent: በአማራ ብሔራዊ ክልላዊ መንግሥት ሲቪል ሰርቪስ እና የሰው ሃብት ልማት ቢሮ /ፑል/ ሰላም እና ጸጥታ ቢሮ ጨምሮ ለ2 ቱም መ/ቤ (Vehicle Purchase, score=90)
-2026-12-10 21:59:36 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b1a73de0a538a0673000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-10 22:00:10 | INFO    | Dashboard: appended tender 8a0673000001
-2026-12-10 22:00:10 | INFO    | Sent: አማራ ብሔራዊ ክልላዊ መንግስት ትምህርት ቢሮ የፅህፈት መሳሪያ እቃዎች፣ የ6ኛ እና 8ኛ ክፍል አገልግሎት የሚውል እቃዎች ካቦ፣ (Vehicle Maintenance, score=85)
-2026-12-10 22:00:14 | INFO    | Dashboard: appended tender 8a44cb000001
-2026-12-10 22:00:14 | INFO    | Sent: UNICEF hereby issues an extension of the bid submission deadline for (LRFP-2026- (Vehicle Purchase, score=80)
-2026-12-10 22:00:15 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b1a4d980a538a3c68000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-10 22:00:48 | INFO    | Dashboard: appended tender 8a3c68000001
-2026-12-10 22:00:48 | INFO    | Sent: City Government of Addis Ababa Health Bureau Tirunesh Beijing General Hospital:  (Vehicle Purchase, score=90)
-2026-12-10 22:00:51 | INFO    | Dashboard: appended tender 8a261d000001
-2026-12-10 22:00:51 | INFO    | Sent: Addis Ababa Tegbareid Poly Technic College: Procurement of Garage Service (Vehicle Maintenance, score=90)
-2026-12-10 22:00:52 | INFO    | Dashboard: regenerated HTML with 119 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-10 22:00:52 | INFO    | Dashboard: wrote JSON array with 119 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-10 22:00:52 | INFO    | Cycle complete: {'scraped': 15, 'new': 6, 'sent': 6, 'skipped': 9, 'errors': 0}
-2026-12-10 22:00:52 | INFO    | ===== Bid News Agent finished =====
+2026-12-11 22:55:14 | INFO    | ===== Bid News Agent starting =====
+2026-12-11 22:55:14 | INFO    | Mode: single
+2026-12-11 22:55:14 | INFO    | Dry-run: False
+2026-12-11 22:55:14 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-11 22:55:14 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-11 22:55:15 | INFO    | Login step 1 OK — CSRF token: A62aIZxxRYPR…
+2026-12-11 22:55:15 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-11 22:55:16 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-11 22:55:16 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-11 22:55:16 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-11 22:55:18 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-11 22:55:20 | INFO    | Dashboard: appended tender 8af8dc000001
+2026-12-11 22:55:20 | INFO    | Sent: የሳቢያን ጠቅላላ ሆስፒታል ለ 2019 ዓ.ም በጀት ዓመት ለ ሆስፒታሉ አገልግሎት የሚውል የተለያዩ እቃዎችን በግልጽ ጨረታ የግዢ (Vehicle Purchase, score=80)
+2026-12-11 22:55:23 | INFO    | Dashboard: appended tender 8afb56000001
+2026-12-11 22:55:23 | INFO    | Sent: Ministry of Foreign Affairs፦ Procurement of Transport Service/ የሰራተኞች ሰርቪስ ኪራይ (Transportation, score=85)
+2026-12-11 22:55:27 | INFO    | Dashboard: appended tender 8a6d6d000001
+2026-12-11 22:55:27 | INFO    | Sent: Ministry of Finance: Procurement of Maintenance and Repair Service (Vehicle Maintenance, score=80)
+2026-12-11 22:55:28 | INFO    | Dashboard: regenerated HTML with 122 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-11 22:55:28 | INFO    | Dashboard: wrote JSON array with 122 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-11 22:55:28 | INFO    | Cycle complete: {'scraped': 15, 'new': 3, 'sent': 3, 'skipped': 12, 'errors': 0}
+2026-12-11 22:55:28 | INFO    | ===== Bid News Agent finished =====
