@@ -1,17 +1,31 @@
-2026-12-16 23:46:33 | INFO    | ===== Bid News Agent starting =====
-2026-12-16 23:46:33 | INFO    | Mode: single
-2026-12-16 23:46:33 | INFO    | Dry-run: False
-2026-12-16 23:46:33 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-16 23:46:33 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-16 23:46:33 | INFO    | Login step 1 OK — CSRF token: LT8KRCJyUtuQ…
-2026-12-16 23:46:33 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-16 23:46:34 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-16 23:46:35 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-16 23:46:35 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-16 23:46:37 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-16 23:46:38 | INFO    | Dashboard: appended tender 8a65a9000001
-2026-12-16 23:46:38 | INFO    | Sent: የአብክመ ውሀና ኢነርጂ ቢሮ (ፑል) እና ተጠሪ ተቋማት የተለያዩ ዕቃዎችን በግልጽ ጨረታ አወዳድሮ አመታዊ ውል በመያዝ ማሰራት  (Vehicle Purchase, score=80)
-2026-12-16 23:46:39 | INFO    | Dashboard: regenerated HTML with 130 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-16 23:46:39 | INFO    | Dashboard: wrote JSON array with 130 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-16 23:46:39 | INFO    | Cycle complete: {'scraped': 15, 'new': 1, 'sent': 1, 'skipped': 14, 'errors': 0}
-2026-12-16 23:46:39 | INFO    | ===== Bid News Agent finished =====
+2026-12-17 12:26:22 | INFO    | ===== Bid News Agent starting =====
+2026-12-17 12:26:22 | INFO    | Mode: single
+2026-12-17 12:26:22 | INFO    | Dry-run: False
+2026-12-17 12:26:22 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-17 12:26:22 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-17 12:26:23 | INFO    | Login step 1 OK — CSRF token: pdBcbbqVUX6q…
+2026-12-17 12:26:23 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-17 12:26:24 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-17 12:26:24 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-17 12:26:24 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-17 12:26:25 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-17 12:26:27 | INFO    | Dashboard: appended tender 8a0d60000001
+2026-12-17 12:26:27 | INFO    | Sent: The Ethiopian Evangelical Church Mekane Yesus Development and Social Services Co (Vehicle Purchase, score=85)
+2026-12-17 12:26:31 | INFO    | Dashboard: appended tender 8ae8a2000001
+2026-12-17 12:26:31 | INFO    | Sent: The Ethiopian Electric Utility (EEU) invites sealed bids from eligible bidders f (Vehicle Purchase, score=90)
+2026-12-17 12:26:35 | INFO    | Dashboard: appended tender 8a0d7e000001
+2026-12-17 12:26:35 | INFO    | Sent: የኢትዮጵያ ፕሬስ ድርጅት የተለያዩ ዕቃዎች እና አገልግሎቶች በግልጽ ጨረታ የግዥ ዘዴ አወዳድሮ መግዛት ይፈልጋል (Vehicle Purchase, score=80)
+2026-12-17 12:26:36 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b2396af0a538a8b21000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-17 12:27:08 | INFO    | Dashboard: appended tender 8a8b21000001
+2026-12-17 12:27:08 | INFO    | Sent: Ethiopian Securities Exchange S.C. (ESX) invites qualified bidders to submit pro (Vehicle Purchase, score=90)
+2026-12-17 12:27:13 | INFO    | Dashboard: appended tender 8a0bcf000001
+2026-12-17 12:27:13 | INFO    | Sent: የአምቦ የገበሬዎች ኅብረት ሥራ ዩኒየን ኃ/የተወሰነ ሀው ሲኖ ትራክ ካርጎ ሞዴል 2026 400 የፈረስ ጉልበት በኖርማል ገቢና  (Vehicle Purchase, score=90)
+2026-12-17 12:27:14 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b238f9b0a538ac5ba000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-17 12:27:46 | INFO    | Dashboard: appended tender 8ac5ba000001
+2026-12-17 12:27:46 | INFO    | Sent: በአማራ ብሔራዊ ክልላዊ መንግሥት፣ በአዊ አስተዳደር ዞን የሚገኘው የአድማስ ሁለገብ የገ/የኅ/ሥ ማኀበራት ዩኒዬን ኃ/የተ ማሽነ (Vehicle Purchase, score=90)
+2026-12-17 12:27:50 | INFO    | Dashboard: appended tender 8ac5b4000001
+2026-12-17 12:27:50 | INFO    | Sent: Bole Sub City : Procurement of Vehicle (Vehicle Purchase, score=90)
+2026-12-17 12:27:51 | INFO    | Dashboard: regenerated HTML with 137 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-17 12:27:51 | INFO    | Dashboard: wrote JSON array with 137 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-17 12:27:51 | INFO    | Cycle complete: {'scraped': 15, 'new': 7, 'sent': 7, 'skipped': 8, 'errors': 0}
+2026-12-17 12:27:51 | INFO    | ===== Bid News Agent finished =====
