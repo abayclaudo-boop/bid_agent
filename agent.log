@@ -1,14 +1,26 @@
-2026-12-22 00:05:23 | INFO    | ===== Bid News Agent starting =====
-2026-12-22 00:05:23 | INFO    | Mode: single
-2026-12-22 00:05:23 | INFO    | Dry-run: False
-2026-12-22 00:05:23 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-22 00:05:23 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-22 00:05:23 | INFO    | Login step 1 OK — CSRF token: YbXymTcDpVH8…
-2026-12-22 00:05:23 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-22 00:05:24 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-22 00:05:24 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-22 00:05:24 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-22 00:05:24 | INFO    | Dashboard: regenerated HTML with 149 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-22 00:05:24 | INFO    | Dashboard: wrote JSON array with 149 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-22 00:05:24 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-22 00:05:24 | INFO    | ===== Bid News Agent finished =====
+2026-12-22 13:32:11 | INFO    | ===== Bid News Agent starting =====
+2026-12-22 13:32:11 | INFO    | Mode: single
+2026-12-22 13:32:11 | INFO    | Dry-run: False
+2026-12-22 13:32:11 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-22 13:32:11 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-22 13:32:11 | INFO    | Login step 1 OK — CSRF token: 3nMwnmncQBW8…
+2026-12-22 13:32:11 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-22 13:32:12 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-22 13:32:13 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-22 13:32:13 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-22 13:32:15 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-22 13:32:16 | INFO    | Dashboard: appended tender 8ac573000001
+2026-12-22 13:32:16 | INFO    | Sent: በደቡብ ጎንደር መስተዳደር ዞን የሊቦከምከም ወረዳ ገንዘብ ጽ/ቤት ለሊቦከምከም ወረዳ ሴክተር መ/ቤቶች አገልግሎት የሚውሉ የተለ (Vehicle Purchase, score=80)
+2026-12-22 13:32:19 | INFO    | Dashboard: appended tender 8a4d24000001
+2026-12-22 13:32:19 | INFO    | Sent: የአቃቂ ቃሊቲ ክፍለ ከተማ ዲዛይንና ግንባታ ሥራዎች ፑል የመንግስት ግዥ ቡድን ለሴክተሮች የሚያስፈልጉ ሞዴል ብሎክ አስተዳደር  (Vehicle Maintenance, score=85)
+2026-12-22 13:32:23 | INFO    | Dashboard: appended tender 8a513e000001
+2026-12-22 13:32:23 | INFO    | Sent: The Union of Ethiopian Women and Children Associations (UEWCA) invites eligible  (Vehicle Purchase, score=90)
+2026-12-22 13:32:24 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b2a29f60a538a0a63000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-22 13:32:56 | INFO    | Dashboard: appended tender 8a0a63000001
+2026-12-22 13:32:56 | INFO    | Sent: በአማራ ብሄራዊ ክልላዊ መንግሥት ሰ/ሸዋ ዞን ገንዘብ መምሪያ የዓ/ከ/ከ/አስ/ገንዘብ ጽ/ቤት በስሩ ለሚገኙ ሴክተር መ/ቤቶች የ (Vehicle Purchase, score=80)
+2026-12-22 13:33:00 | INFO    | Dashboard: appended tender 8af2e1000001
+2026-12-22 13:33:00 | INFO    | Sent: Lideta Sub City : Procurement of Garage Service (Vehicle Maintenance, score=90)
+2026-12-22 13:33:01 | INFO    | Dashboard: regenerated HTML with 154 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-22 13:33:01 | INFO    | Dashboard: wrote JSON array with 154 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-22 13:33:01 | INFO    | Cycle complete: {'scraped': 15, 'new': 5, 'sent': 5, 'skipped': 10, 'errors': 0}
+2026-12-22 13:33:01 | INFO    | ===== Bid News Agent finished =====
