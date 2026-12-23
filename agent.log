@@ -1,21 +1,23 @@
-2026-12-22 22:45:50 | INFO    | ===== Bid News Agent starting =====
-2026-12-22 22:45:50 | INFO    | Mode: single
-2026-12-22 22:45:50 | INFO    | Dry-run: False
-2026-12-22 22:45:50 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-22 22:45:50 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-22 22:45:50 | INFO    | Login step 1 OK — CSRF token: OFt7ug5TV7Gi…
-2026-12-22 22:45:50 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-22 22:45:51 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-22 22:45:52 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-22 22:45:52 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-22 22:45:53 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-22 22:45:55 | INFO    | Dashboard: appended tender 8a962f000001
-2026-12-22 22:45:55 | INFO    | Sent: Ministry of Defense: Procurement of Maintenance and Repair Service (Vehicle Maintenance, score=90)
-2026-12-22 22:45:58 | INFO    | Dashboard: appended tender 8a03d4000001
-2026-12-22 22:45:58 | INFO    | Sent: Shegar City Administration Finance office : Procurement of car maintenance at on (Vehicle Maintenance, score=90)
-2026-12-22 22:46:01 | INFO    | Dashboard: appended tender 8a928c000001
-2026-12-22 22:46:01 | INFO    | Sent: የአማራ ሚዲያ ኮርፖሬሽን (አሚኮ) የተለያዩ የደንብ ልብሶች፣ አላቂ የቢሮ እቃዎች እና Mini OB VAN ውስጣዊ ማሻሻያ (in (Vehicle Maintenance, score=85)
-2026-12-22 22:46:02 | INFO    | Dashboard: regenerated HTML with 157 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-22 22:46:02 | INFO    | Dashboard: wrote JSON array with 157 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-22 22:46:02 | INFO    | Cycle complete: {'scraped': 15, 'new': 3, 'sent': 3, 'skipped': 12, 'errors': 0}
-2026-12-22 22:46:02 | INFO    | ===== Bid News Agent finished =====
+2026-12-23 13:09:39 | INFO    | ===== Bid News Agent starting =====
+2026-12-23 13:09:39 | INFO    | Mode: single
+2026-12-23 13:09:39 | INFO    | Dry-run: False
+2026-12-23 13:09:39 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-23 13:09:39 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-23 13:09:39 | INFO    | Login step 1 OK — CSRF token: zsn1TU77iQXY…
+2026-12-23 13:09:39 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-23 13:09:40 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-23 13:09:40 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-23 13:09:40 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-23 13:09:41 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-23 13:09:42 | INFO    | Dashboard: appended tender 8a9d40000001
+2026-12-23 13:09:42 | INFO    | Sent: Comunità Volontari per il Mondo – CVM Ethiopia invites interested tenderers to p (Vehicle Purchase, score=90)
+2026-12-23 13:09:45 | INFO    | Dashboard: appended tender 8a101c000001
+2026-12-23 13:09:45 | INFO    | Sent: Development Expertise Center (DEC) invites sealed bids from eligible and qualifi (Vehicle Purchase, score=90)
+2026-12-23 13:09:48 | INFO    | Dashboard: appended tender 8abb79000001
+2026-12-23 13:09:48 | INFO    | Sent: St. Paul's Hospital Millennium Medical College : Procurement of Car Maintenance  (Vehicle Maintenance, score=90)
+2026-12-23 13:09:51 | INFO    | Dashboard: appended tender 8abfbe000001
+2026-12-23 13:09:51 | INFO    | Sent: Comunità Volontari per il Mondo – CVM Ethiopia invites interested tenderers to p (Vehicle Purchase, score=90)
+2026-12-23 13:09:52 | INFO    | Dashboard: regenerated HTML with 161 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-23 13:09:52 | INFO    | Dashboard: wrote JSON array with 161 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-23 13:09:52 | INFO    | Cycle complete: {'scraped': 15, 'new': 4, 'sent': 4, 'skipped': 11, 'errors': 0}
+2026-12-23 13:09:52 | INFO    | ===== Bid News Agent finished =====
