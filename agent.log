@@ -1,19 +1,14 @@
-2026-12-24 13:17:27 | INFO    | ===== Bid News Agent starting =====
-2026-12-24 13:17:27 | INFO    | Mode: single
-2026-12-24 13:17:27 | INFO    | Dry-run: False
-2026-12-24 13:17:27 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-24 13:17:27 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-24 13:17:27 | INFO    | Login step 1 OK — CSRF token: mZzn0ipqtYZA…
-2026-12-24 13:17:27 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-24 13:17:28 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-24 13:17:29 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-24 13:17:29 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-24 13:17:29 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-24 13:17:31 | INFO    | Dashboard: appended tender 8a45f8000001
-2026-12-24 13:17:31 | INFO    | Sent: Ethiopian Federal Police: Procurement of Isuzu FSR (Vehicle Purchase, score=95)
-2026-12-24 13:17:34 | INFO    | Dashboard: appended tender 8a45e2000001
-2026-12-24 13:17:34 | INFO    | Sent: Wolaita Sodo University: Procurement of Vehicle (Vehicle Purchase, score=90)
-2026-12-24 13:17:35 | INFO    | Dashboard: regenerated HTML with 164 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-24 13:17:35 | INFO    | Dashboard: wrote JSON array with 164 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-24 13:17:35 | INFO    | Cycle complete: {'scraped': 15, 'new': 2, 'sent': 2, 'skipped': 13, 'errors': 0}
-2026-12-24 13:17:35 | INFO    | ===== Bid News Agent finished =====
+2026-12-24 22:30:41 | INFO    | ===== Bid News Agent starting =====
+2026-12-24 22:30:41 | INFO    | Mode: single
+2026-12-24 22:30:41 | INFO    | Dry-run: False
+2026-12-24 22:30:41 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-24 22:30:41 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-24 22:30:42 | INFO    | Login step 1 OK — CSRF token: dw62PxLze1K4…
+2026-12-24 22:30:42 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-24 22:30:42 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-24 22:30:43 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-24 22:30:43 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-24 22:30:43 | INFO    | Dashboard: regenerated HTML with 164 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-24 22:30:43 | INFO    | Dashboard: wrote JSON array with 164 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-24 22:30:43 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
+2026-12-24 22:30:43 | INFO    | ===== Bid News Agent finished =====
