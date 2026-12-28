@@ -1,14 +1,20 @@
-2026-12-27 21:54:06 | INFO    | ===== Bid News Agent starting =====
-2026-12-27 21:54:06 | INFO    | Mode: single
-2026-12-27 21:54:06 | INFO    | Dry-run: False
-2026-12-27 21:54:06 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-27 21:54:06 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-27 21:54:07 | INFO    | Login step 1 OK — CSRF token: unceg0ORWZH2…
-2026-12-27 21:54:07 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-27 21:54:07 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-27 21:54:08 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-27 21:54:08 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-27 21:54:08 | INFO    | Dashboard: regenerated HTML with 168 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-27 21:54:08 | INFO    | Dashboard: wrote JSON array with 168 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-27 21:54:08 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-27 21:54:08 | INFO    | ===== Bid News Agent finished =====
+2026-12-28 15:39:47 | INFO    | ===== Bid News Agent starting =====
+2026-12-28 15:39:47 | INFO    | Mode: single
+2026-12-28 15:39:47 | INFO    | Dry-run: False
+2026-12-28 15:39:47 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-28 15:39:47 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-28 15:39:47 | INFO    | Login step 1 OK — CSRF token: vbynbbmlMraY…
+2026-12-28 15:39:47 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-28 15:39:48 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-28 15:39:48 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-28 15:39:48 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-28 15:39:49 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-28 15:39:51 | INFO    | Dashboard: appended tender 8a3aa9000001
+2026-12-28 15:39:51 | INFO    | Sent: The ORDA Ethiopia has a plan to purchase Electric Bus with 50 or more seats. (Vehicle Purchase, score=90)
+2026-12-28 15:39:54 | INFO    | Dashboard: appended tender 8a3045000001
+2026-12-28 15:39:54 | INFO    | Sent: Development Expertise Center (DEC) invites eligible suppliers and service provid (Vehicle Purchase, score=80)
+2026-12-28 15:39:58 | INFO    | Skip (not relevant, score=0): Sandford International School invites interested bidders for the supply, deliver
+2026-12-28 15:39:58 | INFO    | Dashboard: regenerated HTML with 170 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-28 15:39:58 | INFO    | Dashboard: wrote JSON array with 170 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-28 15:39:58 | INFO    | Cycle complete: {'scraped': 15, 'new': 3, 'sent': 2, 'skipped': 13, 'errors': 0}
+2026-12-28 15:39:58 | INFO    | ===== Bid News Agent finished =====
