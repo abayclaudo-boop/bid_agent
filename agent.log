@@ -1,14 +1,26 @@
-2026-12-29 01:30:43 | INFO    | ===== Bid News Agent starting =====
-2026-12-29 01:30:43 | INFO    | Mode: single
-2026-12-29 01:30:43 | INFO    | Dry-run: False
-2026-12-29 01:30:43 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-29 01:30:43 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-29 01:30:43 | INFO    | Login step 1 OK — CSRF token: npp4GgKm6dsB…
-2026-12-29 01:30:43 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-29 01:30:44 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-29 01:30:45 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-29 01:30:45 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-29 01:30:45 | INFO    | Dashboard: regenerated HTML with 170 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-29 01:30:45 | INFO    | Dashboard: wrote JSON array with 170 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-29 01:30:45 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2026-12-29 01:30:45 | INFO    | ===== Bid News Agent finished =====
+2026-12-29 14:36:40 | INFO    | ===== Bid News Agent starting =====
+2026-12-29 14:36:40 | INFO    | Mode: single
+2026-12-29 14:36:40 | INFO    | Dry-run: False
+2026-12-29 14:36:40 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-29 14:36:40 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-29 14:36:40 | INFO    | Login step 1 OK — CSRF token: 0qqTn5b0aTqY…
+2026-12-29 14:36:40 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-29 14:36:41 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-29 14:36:42 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-29 14:36:42 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-29 14:36:43 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-29 14:36:45 | INFO    | Dashboard: appended tender 8a63df000001
+2026-12-29 14:36:45 | INFO    | Sent: የየካ ክ/ከተማ ፖሊስ ዋና መምሪያ ለ2019 በጀት ዓመት ለመምሪያውና ለተለያዩ የስራ ክፍሎች አገልግሎት የሚውሉ የተለያዩ ዕቃዎ (Vehicle Purchase, score=80)
+2026-12-29 14:36:48 | INFO    | Dashboard: appended tender 8ac34c000001
+2026-12-29 14:36:48 | INFO    | Sent: የሆለታ ንብ ምርምር ማዕከል የመሥሪያ ቤቱን ተሽከርካሪዎች ህጋዊ ፈቃድ ካላቸው ጋራዦች ጋር በግልፅ ጨረታ አወዳድሮ ለማሳደስ ( (Vehicle Maintenance, score=90)
+2026-12-29 14:36:51 | INFO    | Dashboard: appended tender 8ac34c000001
+2026-12-29 14:36:51 | INFO    | Sent: በአርሲ ዞን ጋለማ የገ/ሕ/ሥራ ዩኒየን ሐላፊነቱ የተ.የግ/ማህበር የመኪና ግዢ በጨረታ አወዳድሮ መግዛት ይፈልጋል (Vehicle Purchase, score=90)
+2026-12-29 14:36:52 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b3368310a538a0704000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2026-12-29 14:37:25 | INFO    | Dashboard: appended tender 8a0704000001
+2026-12-29 14:37:25 | INFO    | Sent: በየካ ክ/ከተማ ጤና ጽ/ቤት የጉራራ ጤና ጣቢያ የተለያዩ ዕቃዎችና አገልግሎቶችን (የሕክምና መሣሪያዎች፣ የደንብ ልብስ ስፌት፣  (Vehicle Maintenance, score=80)
+2026-12-29 14:37:28 | INFO    | Dashboard: appended tender 8aadde000001
+2026-12-29 14:37:28 | INFO    | Sent: የፌዴራል ቤቶች ኮርፖሬሽን የኤሌክትሪክ መኪናን በግልጽ ጨረታ አወዳድሮ ግዥ መፈፀም ይፈልጋል (Vehicle Purchase, score=90)
+2026-12-29 14:37:29 | INFO    | Dashboard: regenerated HTML with 175 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-29 14:37:29 | INFO    | Dashboard: wrote JSON array with 175 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-29 14:37:29 | INFO    | Cycle complete: {'scraped': 15, 'new': 5, 'sent': 5, 'skipped': 10, 'errors': 0}
+2026-12-29 14:37:29 | INFO    | ===== Bid News Agent finished =====
