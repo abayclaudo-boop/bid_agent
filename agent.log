@@ -1,26 +1,17 @@
-2026-12-30 13:42:51 | INFO    | ===== Bid News Agent starting =====
-2026-12-30 13:42:51 | INFO    | Mode: single
-2026-12-30 13:42:51 | INFO    | Dry-run: False
-2026-12-30 13:42:51 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-30 13:42:51 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-30 13:42:52 | INFO    | Login step 1 OK — CSRF token: ClPkcVMVk10z…
-2026-12-30 13:42:52 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-30 13:42:53 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-30 13:42:53 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-30 13:42:53 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-30 13:42:54 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-30 13:42:55 | INFO    | Dashboard: appended tender 8a769c000001
-2026-12-30 13:42:55 | INFO    | Sent: The Hunger Project-Ethiopia (THP-E) invite to eligible bidders to procurement of (Vehicle Purchase, score=90)
-2026-12-30 13:42:59 | INFO    | Dashboard: appended tender 8a729c000001
-2026-12-30 13:42:59 | INFO    | Sent: The Hunger Project - Ethiopia (THP-E) invite to eligible bidders to procurement  (Vehicle Purchase, score=90)
-2026-12-30 13:43:02 | INFO    | Dashboard: appended tender 8a050b000001
-2026-12-30 13:43:02 | INFO    | Sent: የአብክመ ውሀና ኢነርጂ ቢሮ (ቱል) እና ተጠሪ ተቋማት የተለያዩ ዕቃዎችን በግልጽ ጨረታ አወዳድሮ አመታዊ ውል በመያዝ ማሰራት  (Vehicle Purchase, score=80)
-2026-12-30 13:43:03 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b34c7a00a538a0202000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
-2026-12-30 13:43:36 | INFO    | Dashboard: appended tender 8a0202000001
-2026-12-30 13:43:36 | INFO    | Sent: የቡሬ የመጀመሪያ ደረጃ ሆስፒታል በተያዘው 2019 በጀት ዓመት የሚገዛቸው የተለያዩ እቃዎችን በግልጽ ጨረታ አወዳድሮ መግዛት ይ (Vehicle Purchase, score=80)
-2026-12-30 13:43:39 | INFO    | Dashboard: appended tender 8aff57000001
-2026-12-30 13:43:39 | INFO    | Sent: Hawassa University: Procurement of three Vehicles Maintenance & Services (Vehicle Maintenance, score=90)
-2026-12-30 13:43:40 | INFO    | Dashboard: regenerated HTML with 180 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-30 13:43:40 | INFO    | Dashboard: wrote JSON array with 180 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-30 13:43:40 | INFO    | Cycle complete: {'scraped': 15, 'new': 5, 'sent': 5, 'skipped': 10, 'errors': 0}
-2026-12-30 13:43:40 | INFO    | ===== Bid News Agent finished =====
+2026-12-30 23:17:13 | INFO    | ===== Bid News Agent starting =====
+2026-12-30 23:17:13 | INFO    | Mode: single
+2026-12-30 23:17:13 | INFO    | Dry-run: False
+2026-12-30 23:17:13 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-30 23:17:13 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-30 23:17:14 | INFO    | Login step 1 OK — CSRF token: 4MIzYaBBVsbh…
+2026-12-30 23:17:14 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-30 23:17:14 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-30 23:17:15 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-30 23:17:15 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-30 23:17:16 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-30 23:17:18 | INFO    | Dashboard: appended tender 8a8530000001
+2026-12-30 23:17:18 | INFO    | Sent: የአ/አበባ ፖሊስ ዋና ጠቅላይ መምሪያ በ2019 በጀት ዓመት የተለያዩ ዕቃዎችን በግልጽ ጨረታ አወዳድሮ መግዛት ይፈልጋል (Vehicle Purchase, score=80)
+2026-12-30 23:17:19 | INFO    | Dashboard: regenerated HTML with 181 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-30 23:17:19 | INFO    | Dashboard: wrote JSON array with 181 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-30 23:17:19 | INFO    | Cycle complete: {'scraped': 15, 'new': 1, 'sent': 1, 'skipped': 14, 'errors': 0}
+2026-12-30 23:17:19 | INFO    | ===== Bid News Agent finished =====
