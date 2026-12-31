@@ -1,17 +1,19 @@
-2026-12-30 23:17:13 | INFO    | ===== Bid News Agent starting =====
-2026-12-30 23:17:13 | INFO    | Mode: single
-2026-12-30 23:17:13 | INFO    | Dry-run: False
-2026-12-30 23:17:13 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2026-12-30 23:17:13 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2026-12-30 23:17:14 | INFO    | Login step 1 OK — CSRF token: 4MIzYaBBVsbh…
-2026-12-30 23:17:14 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2026-12-30 23:17:14 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2026-12-30 23:17:15 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2026-12-30 23:17:15 | INFO    | Scraped 15 items from 2merkato Tenders
-2026-12-30 23:17:16 | INFO    | Groq: using model 'openai/gpt-oss-120b'
-2026-12-30 23:17:18 | INFO    | Dashboard: appended tender 8a8530000001
-2026-12-30 23:17:18 | INFO    | Sent: የአ/አበባ ፖሊስ ዋና ጠቅላይ መምሪያ በ2019 በጀት ዓመት የተለያዩ ዕቃዎችን በግልጽ ጨረታ አወዳድሮ መግዛት ይፈልጋል (Vehicle Purchase, score=80)
-2026-12-30 23:17:19 | INFO    | Dashboard: regenerated HTML with 181 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2026-12-30 23:17:19 | INFO    | Dashboard: wrote JSON array with 181 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2026-12-30 23:17:19 | INFO    | Cycle complete: {'scraped': 15, 'new': 1, 'sent': 1, 'skipped': 14, 'errors': 0}
-2026-12-30 23:17:19 | INFO    | ===== Bid News Agent finished =====
+2026-12-31 13:56:13 | INFO    | ===== Bid News Agent starting =====
+2026-12-31 13:56:13 | INFO    | Mode: single
+2026-12-31 13:56:13 | INFO    | Dry-run: False
+2026-12-31 13:56:13 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2026-12-31 13:56:13 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2026-12-31 13:56:14 | INFO    | Login step 1 OK — CSRF token: 3D6Npg3Tzzaw…
+2026-12-31 13:56:14 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2026-12-31 13:56:14 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2026-12-31 13:56:15 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2026-12-31 13:56:15 | INFO    | Scraped 15 items from 2merkato Tenders
+2026-12-31 13:56:16 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2026-12-31 13:56:18 | INFO    | Dashboard: appended tender 8a3e58000001
+2026-12-31 13:56:18 | INFO    | Sent: የደቡብ ኢትዮጵያ ክልላዊ መንግሥት ጤና ቢሮ ለ2019 በጀት ዓመት የተለያዩ ዕቃዎችን በግልጽ ጨረታ አወዳድሮ ለመግዛት ይፈልጋል (Vehicle Purchase, score=80)
+2026-12-31 13:56:21 | INFO    | Dashboard: appended tender 8af84a000001
+2026-12-31 13:56:21 | INFO    | Sent: Lideta Sub City፡ የከባድ መኪና ገራዥ ጨረታ (Vehicle Maintenance, score=90)
+2026-12-31 13:56:22 | INFO    | Dashboard: regenerated HTML with 183 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2026-12-31 13:56:22 | INFO    | Dashboard: wrote JSON array with 183 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2026-12-31 13:56:22 | INFO    | Cycle complete: {'scraped': 15, 'new': 2, 'sent': 2, 'skipped': 13, 'errors': 0}
+2026-12-31 13:56:22 | INFO    | ===== Bid News Agent finished =====
