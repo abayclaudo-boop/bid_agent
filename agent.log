@@ -1,14 +1,26 @@
-2027-01-01 23:16:36 | INFO    | ===== Bid News Agent starting =====
-2027-01-01 23:16:36 | INFO    | Mode: single
-2027-01-01 23:16:36 | INFO    | Dry-run: False
-2027-01-01 23:16:36 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
-2027-01-01 23:16:36 | INFO    | Login step 1: GET https://tender.2merkato.com/login
-2027-01-01 23:16:37 | INFO    | Login step 1 OK — CSRF token: y7cLUBqC65pd…
-2027-01-01 23:16:37 | INFO    | Login step 2: POST https://tender.2merkato.com/login
-2027-01-01 23:16:37 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
-2027-01-01 23:16:38 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
-2027-01-01 23:16:38 | INFO    | Scraped 15 items from 2merkato Tenders
-2027-01-01 23:16:38 | INFO    | Dashboard: regenerated HTML with 187 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
-2027-01-01 23:16:38 | INFO    | Dashboard: wrote JSON array with 187 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
-2027-01-01 23:16:38 | INFO    | Cycle complete: {'scraped': 15, 'new': 0, 'sent': 0, 'skipped': 15, 'errors': 0}
-2027-01-01 23:16:38 | INFO    | ===== Bid News Agent finished =====
+2027-01-02 13:04:27 | INFO    | ===== Bid News Agent starting =====
+2027-01-02 13:04:27 | INFO    | Mode: single
+2027-01-02 13:04:27 | INFO    | Dry-run: False
+2027-01-02 13:04:27 | INFO    | LLM backend: Groq (model=openai/gpt-oss-120b, fallbacks=5) — free tier, 1000 req/day
+2027-01-02 13:04:27 | INFO    | Login step 1: GET https://tender.2merkato.com/login
+2027-01-02 13:04:28 | INFO    | Login step 1 OK — CSRF token: 2TpG6eeJjQ4a…
+2027-01-02 13:04:28 | INFO    | Login step 2: POST https://tender.2merkato.com/login
+2027-01-02 13:04:29 | INFO    | Login OK (final URL: https://tender.2merkato.com/tenders, status=200)
+2027-01-02 13:04:29 | INFO    | [2merkato Tenders] inertia_json parser: extracted 15 items via path 'props.tenders.data'
+2027-01-02 13:04:29 | INFO    | Scraped 15 items from 2merkato Tenders
+2027-01-02 13:04:30 | INFO    | Groq: using model 'openai/gpt-oss-120b'
+2027-01-02 13:04:32 | INFO    | Dashboard: appended tender 8a2fb5000001
+2027-01-02 13:04:32 | INFO    | Sent: የወንዶ ትራንስፖርት ኩባንያ በ2019 በጀት ዓመት ለኩባንያው አገልግሎት የሚውሉ ለከባድ ተሽከርካሪዎች የሚያገለግል ጎማ፣ የቮል (Vehicle Maintenance, score=90)
+2027-01-02 13:04:35 | INFO    | Dashboard: appended tender 8a0590000001
+2027-01-02 13:04:35 | INFO    | Sent: Nefas Silk Lafto Sub City: Procurement of heavy track car Maintenance and Repair (Vehicle Maintenance, score=90)
+2027-01-02 13:04:39 | INFO    | Dashboard: appended tender 8ab0e3000001
+2027-01-02 13:04:39 | INFO    | Sent: Addis Ababa City Administrator Health Bureau: Procurement of Maintenance and Rep (Vehicle Maintenance, score=80)
+2027-01-02 13:04:42 | INFO    | Dashboard: appended tender 8ab6db000001
+2027-01-02 13:04:42 | INFO    | Sent: Addis Ababa City Administrative Health Bureau Yekatit 12 Hospital Medical Colleg (Vehicle Maintenance, score=80)
+2027-01-02 13:04:44 | WARNING | LLM rate-limited for https://tender.2merkato.com/tenders/6b3899c30a538aa2fd000001 (retry in 30s): Groq API returned 429 (transient: rate-limit or high demand)
+2027-01-02 13:05:16 | INFO    | Dashboard: appended tender 8aa2fd000001
+2027-01-02 13:05:16 | INFO    | Sent: Ministry of Defense: አላቂ የጋራዥ መስሪያ ዕቃዎች እና የማሽን አላቂ መስሪያ ዕቃ//LMD//2 (Vehicle Maintenance, score=85)
+2027-01-02 13:05:17 | INFO    | Dashboard: regenerated HTML with 192 tenders at /home/runner/work/bid_agent/bid_agent/data/index.html
+2027-01-02 13:05:17 | INFO    | Dashboard: wrote JSON array with 192 tenders at /home/runner/work/bid_agent/bid_agent/data/tenders.json
+2027-01-02 13:05:17 | INFO    | Cycle complete: {'scraped': 15, 'new': 5, 'sent': 5, 'skipped': 10, 'errors': 0}
+2027-01-02 13:05:17 | INFO    | ===== Bid News Agent finished =====
